@@ -1,0 +1,84 @@
+/* Lienzo tipo “hoja de Word” (A4 aprox. a 96 dpi) */
+        :root{
+            /* Escala tipográfica Fibonacci (px) */
+            --h1: 55;
+            --h2: 34;
+            --h3: 21;
+            --h4: 13;
+            --h5: 8;
+            --h6: 5;
+        }
+        html,body{height:100%}
+        body{
+            margin:0;
+            background:#4a4a4a;
+            font-family: system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Helvetica Neue",Arial,sans-serif;
+            line-height:1.5;
+        }
+        .sheet{
+            width: 794px;                 /* A4 ~ 210 mm */
+            min-height: 1123px;           /* A4 ~ 297 mm */
+            margin: 24px auto;
+            background:#fff;
+            box-shadow: 0 8px 24px rgba(0,0,0,.25);
+            padding: 96px;                /* márgenes 1" */
+            box-sizing: border-box;
+        }
+
+        /* ——— Encabezados (Fibonacci) ——— */
+        /* Centrados (negrita) */
+        .h1-c{font-weight:700;text-align:center;font-size: calc(var(--h1)*1px); margin: .8em 0 .4em}
+        .h2-c{font-weight:700;text-align:center;font-size: calc(var(--h2)*1px); margin: .8em 0 .4em}
+        .h3-c{font-weight:700;text-align:center;font-size: calc(var(--h3)*1px); margin: .8em 0 .4em}
+
+        /* Izquierda (negrita) */
+        .h1-l{font-weight:700;text-align:left;  font-size: calc(var(--h1)*1px); margin: .8em 0 .4em}
+        .h2-l{font-weight:700;text-align:left;  font-size: calc(var(--h2)*1px); margin: .8em 0 .4em}
+        .h3-l{font-weight:700;text-align:left;  font-size: calc(var(--h3)*1px); margin: .8em 0 .4em}
+
+        /* (Opcional) h4–h6 por si los necesitas más tarde */
+        h4{font-size: calc(var(--h4)*1px);font-weight:700;margin:.7em 0 .35em}
+        h5{font-size: calc(var(--h5)*1px);font-weight:700;margin:.7em 0 .35em}
+        h6{font-size: calc(var(--h6)*1px);font-weight:700;margin:.7em 0 .35em}
+
+        /* ——— Párrafos ——— */
+        /* Párrafo estándar “apto” para documentos (legible, ancho moderado) */
+        p{font-size:16px; max-width: 65ch; text-align: justify; hyphens:auto; margin: .6em 0}
+
+        /* ——— Tablas ——— */
+        table{
+            border-collapse: collapse;
+            width: 100%;
+            margin: 1rem 0;
+        }
+        th, td{
+            padding: .6rem .75rem;
+            border: 1px solid currentColor;
+            vertical-align: middle;
+        }
+
+        /* Estilo 1: negro */
+        .table-black{
+            color:#000;
+        }
+        .table-black thead th{
+            background:#000; color:#fff;
+        }
+        .table-black tbody tr:nth-child(even){
+            background:#f3f3f3;
+        }
+
+        /* Estilo 2: azul #10A6E2 */
+        .table-blue{
+            color:#0b7fb0;                 /* texto y bordes */
+        }
+        .table-blue thead th{
+            background:#10A6E2; color:#fff;
+        }
+        .table-blue tbody tr:nth-child(even){
+            background:#eef8fd;
+        }
+
+        /* Alineaciones de texto para tablas */
+        .t-center td, .t-center th{ text-align: center; }
+        .t-left   td, .t-left   th{ text-align: left;   }

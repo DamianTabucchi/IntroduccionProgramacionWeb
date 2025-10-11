@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Introducción a la Programación Web</title>
+    <link rel="stylesheet" href="css/base.css">
+</head>
+<body>
+  <main class="sheet">
+    <a href="index.html">Home</a>
+    <h1 class="h1-c">Tablas</h1>
+
+    <h2 class="h2-c">Varios ejemplos de tablas</h2>
+
+    <h3 class="h3-c">Tabla negra, texto centrado</h3>
+    <table class="table-black t-center">
+      <thead>
+        <tr><th>Col A</th><th>Col B</th><th>Col C</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>2</td><td>3</td></tr>
+        <tr><td>4</td><td>5</td><td>6</td></tr>
+      </tbody>
+    </table>
+
+    <h3 class="h3-l">Tabla azul, texto a la izquierda</h3>
+    <table class="table-blue t-left">
+      <thead>
+        <tr><th>Producto</th><th>Cantidad</th><th>Precio</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Item A</td><td>2</td><td>€10</td></tr>
+        <tr><td>Item B</td><td>5</td><td>€7</td></tr>
+      </tbody>
+    </table>
+
+        <table class="table-gray">
+    <caption>Ventas Q1</caption>
+    <thead>
+        <tr><th scope="col">Mes</th><th scope="col" class="num">AR$</th></tr>
+    </thead>
+    <tbody>
+        <tr><th scope="row">Enero</th><td class="num">1200</td></tr>
+        <tr><th scope="row">Febrero</th><td class="num">1300</td></tr>
+        <tr><th scope="row">Marzo</th><td class="num">1400</td></tr>
+    </tbody>
+    <tfoot>
+        <tr><th>Total</th><td class="num">3900</td></tr>
+    </tfoot>
+    </table>
+
+    <!-- 2) Tabla verde, centrada, tipo “horario” -->
+    <table class="table-green">
+    <thead>
+        <tr><th>Hora</th><th>Lunes</th><th>Miércoles</th><th>Viernes</th></tr>
+    </thead>
+    <tbody>
+        <tr><th scope="row">18:00</th><td>Fundamentos</td><td>Perspectiva</td><td>Figura</td></tr>
+        <tr><th scope="row">19:00</th><td>Práctica</td><td>Proyectos</td><td>Correcciones</td></tr>
+    </tbody>
+    </table>
+
+    <!-- 3) Borderless + compact: materiales con notas -->
+    <table class="table-borderless table-compact">
+    <thead>
+        <tr><th>Material</th><th>Notas</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>Lápiz HB</td><td>Uso general</td></tr>
+        <tr><td>Lápiz 2B</td><td>Sombras suaves</td></tr>
+        <tr><td>Papel A4</td><td>90–120 g/m²</td></tr>
+    </tbody>
+    </table>
+
+    <!-- 4) Colgroup: control de anchos por columna -->
+    <table class="table-gray">
+    <colgroup>
+        <col class="col-narrow"><col class="col-wide">
+    </colgroup>
+    <thead>
+        <tr><th>Recurso</th><th>Descripción</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>Plantillas</td><td>PDF imprimibles de líneas, elipses y cubos.</td></tr>
+        <tr><td>Brushes</td><td>Paquetes para Procreate y Krita.</td></tr>
+    </tbody>
+    </table>
+
+    <!-- 5) Colspan/Rowspan: agenda resumida -->
+    <table class="table-gray">
+    <thead>
+        <tr><th>Sesión</th><th colspan="2">Contenido</th></tr>
+    </thead>
+    <tbody>
+        <tr><th scope="row">1</th><td>Línea</td><td>Control y presión</td></tr>
+        <tr>
+        <th scope="row" rowspan="2">2</th>
+        <td colspan="2">Perspectiva</td>
+        </tr>
+        <tr><td>1 punto</td><td>2 puntos</td></tr>
+    </tbody>
+    </table>
+    <table class="compact">
+    <thead>
+        <tr><th>Producto</th><th>Precio</th><th>Stock</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>Lápiz HB</td><td>$500</td><td>Disponible</td></tr>
+        <tr><td>Papel A4</td><td>$900</td><td>Bajo</td></tr>
+    </tbody>
+    </table>
+
+    <!-- Tabla 2: espaciosa -->
+    <table class="roomy">
+    <thead>
+        <tr><th>Clase</th><th>Horario</th><th>Docente</th></tr>
+    </thead>
+    <tbody>
+        <tr><td>Fundamentos</td><td>18:00</td><td>Damian</td></tr>
+        <tr><td>Perspectiva</td><td>19:00</td><td>Damian</td></tr>
+    </tbody>
+    </table>
+  </main>
+</body>
+</html>
