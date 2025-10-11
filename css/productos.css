@@ -3,6 +3,7 @@
 html, body { margin: 0; padding: 0; }
 
 /* Lienzo */
+/*
 body {
   font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
   background: #f7fafc;
@@ -14,6 +15,7 @@ body {
   margin: 32px auto;
   padding: 0 16px;
 }
+*/
 
 h1, h2 { margin: 0 0 16px; }
 
